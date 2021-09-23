@@ -12,7 +12,7 @@ Each of the properly defined extensions will be displayed in the "Extensions" ta
 ## Built-in extensions
 
 ### Web terminal (ttyd)
-Octo4a is bundled with a web terminal extension utilizing [ttyd](https://github.com/tsl0922/ttyd), which allows for easy access to the underlying shell without a separate ssh client. By default, it runs on port 5002.
+Octo4a is bundled with a web terminal extension utilizing [ttyd](https://github.com/tsl0922/ttyd), which allows for easy access to the underlying shell without a separate ssh client. By default, it runs on port 5002, with user "root" and SSH credentials (Fallbacks to "octoprint" when not defined)
 
 ## Supported extensions
 
