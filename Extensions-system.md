@@ -1,5 +1,3 @@
-# Extension system
-
 With 1.0.0 release, octo4a added support for additional "Extensions" - extra scripts running in the Linux environment, that add additional functionalities to octo4a.
 
 Each extension resides in `extensions` folder inside the octo4a installation (`Android/data/com.octo4a`) and contains the following:
