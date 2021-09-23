@@ -4,15 +4,15 @@ Octo4a should run on Android 5 (Lolipop) and newer, because it uses Termux under
 
 ### Why cannot I download octo4a from the Play Store?
 
-Unfortunately due to legal and technical limitations the Play Store does not allow apps like octo4a.
+Unfortunately due to legal and technical limitations, the Play Store does not allow apps like octo4a.
 
 ### How do I charge my phone and connect to the printer at the same time?
 
 You can use an Y USB cable (search for "usb otg y cable", [example cable on Aliexpress](https://pl.aliexpress.com/item/4000478500211.html)). It splits the data and power cables between your printer and phone charger.
 
-![An image showing an USB Y cable](.github/OTG-connection.png)
+[[https://github.com/feelfreelinux/octo4a/blob/main/.github/OTG-connection.png|alt=An image showing an USB Y cable]]
 
-Unfortunately not all phones support charging and USB OTG at the same time. Sometimes the issue is on the software side and changing your ROM might enable charging via the Y cable.
+Unfortunately, not all phones support charging and USB OTG at the same time. Sometimes the issue is on the software side and changing your ROM might enable charging via the Y cable.
 
 Another workaround is to just use wireless charging if the phone supports it, and connect the printer via a normal OTG adapter.
 
