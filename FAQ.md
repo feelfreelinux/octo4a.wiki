@@ -8,6 +8,7 @@ Unfortunately due to legal and technical limitations, the Play Store does not al
 
 ### How do I charge my phone and connect to the printer at the same time?
 
+See https://github.com/feelfreelinux/octo4a/wiki/Connecting-to-printer-via-OTG,-simultaneous-charging
 
 ### I want to access OctoPrint's data. How can I do that?
 
