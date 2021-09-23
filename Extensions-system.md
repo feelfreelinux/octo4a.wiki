@@ -8,6 +8,7 @@ Each extension resides in `extensions` folder inside the octo4a installation (`A
 Each of the properly defined extensions will be displayed in the "Extensions" tab of octo4a. After manually enabling an extension, the app will start them along with OctoPrint run.
 
 <img src="https://i.imgur.com/LjWv57h.png" alt="extension tab" width="400">
+
 ***
 
 
