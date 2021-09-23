@@ -1,7 +1,7 @@
 In order to use your printer with octo4a, you need to connect it to your phone with an OTG cable.
 You can use an Y USB cable (search for "usb otg y cable", [example cable on Aliexpress](https://pl.aliexpress.com/item/4000478500211.html)). It splits the data and power cables between your printer and phone charger.
 
-[[https://github.com/feelfreelinux/octo4a/blob/master/.github/OTG-connection.png|alt=An image showing an USB Y cable]]
+<img src="https://github.com/feelfreelinux/octo4a/blob/master/.github/OTG-connection.png" alt="An image showing an USB Y cable" width="650">
 
 ## Simultaneous charging
 
