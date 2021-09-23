@@ -8,19 +8,19 @@ Unfortunately due to legal and technical limitations, the Play Store does not al
 
 ### How do I charge my phone and connect to the printer at the same time?
 
-You can use an Y USB cable (search for "usb otg y cable", [example cable on Aliexpress](https://pl.aliexpress.com/item/4000478500211.html)). It splits the data and power cables between your printer and phone charger.
 
-[[https://github.com/feelfreelinux/octo4a/blob/master/.github/OTG-connection.png|alt=An image showing an USB Y cable]]
+### I want to access OctoPrint's data. How can I do that?
 
-Unfortunately, not all phones support charging and USB OTG at the same time. Sometimes the issue is on the software side and changing your ROM might enable charging via the Y cable.
+You can access all the data from `Android/data/com.octo4a` folder.
+Can't see the folder? Since Android 11 the access to it has been limited. You can work it around by using the built-in files app. [See more in this thread on reddit.](https://www.reddit.com/r/Android/comments/j3zgmm/managing_files_in_the_androiddata_folder_on/)
 
-Another workaround is to just use wireless charging if the phone supports it, and connect the printer via a normal OTG adapter.
+### I'm trying to install a plugin but it does not work. What can I do?
 
-If you don't care about your phone's condition you can also replace the battery inside with a 3.7V power supply, but we do not recommend this approach since it might cause damage to the phone and even start a fire.
+If you haven't already, please install "Plugin dependencies" from octo4a settings and try again. If that does not take care of the problem, please leave a message on the Telegram channel or create an issue describing the plugin you're trying to install.
 
 ### The performance of OctoPrint is poor when the screen is off. What can I do?
 
-Please try disabling any battery optimizations in your phone settings. Also make sure that the phone is plugged in and charging. As a last resort you can prevent the screen from turning off by going to the the developer settings and checking "Stay Awake".
+Please try disabling any battery optimizations in your phone settings. Also make sure that the phone is plugged in and charging. As a last resort, you can prevent the screen from turning off by going to the the developer settings and checking "Stay Awake".
 
 ### My printer is not being automatically detected by octo4a. The app says "Printer not connected" even though it is connected via USB.
 
