@@ -10,5 +10,5 @@ Unfortunately, not all phones support charging and USB OTG at the same time. Som
 ### Wireless charging workaround
 Another workaround is to just use wireless charging if the phone supports it, and connect the printer via a normal OTG adapter.
 
-## Connecting power to battery terminals
+### Connecting power to battery terminals
 If you don't care about your phone's condition you can also replace the battery inside with a 3.7V power supply, but we do not recommend this approach since it might cause damage to the phone and even start a fire.
