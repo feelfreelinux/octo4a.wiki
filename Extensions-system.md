@@ -1,11 +1,15 @@
 With 1.0.0 release, octo4a added support for additional "Extensions" - extra scripts running in the Linux environment, that add additional functionalities to octo4a.
 
+## Implementing an extension
+
 Each extension resides in `extensions` folder inside the octo4a installation (`Android/data/com.octo4a`) and contains the following:
 - `manifest.json` - a json file containing the "description" and "title" field.
 - `start.sh` - a bash script that starts a given extension and blocks thread until finished.
 - `kill.sh` - a bash script that stops execution of process ran with `start.sh`.
 
 Each of the properly defined extensions will be displayed in the "Extensions" tab of octo4a. After manually enabling an extension, the app will start them along with OctoPrint run.
+
+For ease of extension installation, a simple one-run installation script can be made. Take a look at the [Klipper installation script](https://github.com/feelfreelinux/octo4a/blob/master/scripts/setup-klipper.sh) as an example.
 
 <img src="https://i.imgur.com/LjWv57h.png" alt="extension tab" width="400">
 
