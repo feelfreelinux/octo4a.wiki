@@ -27,4 +27,5 @@ Klipper support comes as an experimental extension for octo4a. To install it, pl
 bash <(curl -s https://raw.githubusercontent.com/feelfreelinux/octo4a/master/scripts/setup-klipper.sh)
 ```
 
-From SSH or the "Web terminal". This will guide you through Klipper installation. After a successful install, and restarting the app, the Klipper extension should show up in octo4a.
+From SSH or the "Web terminal". This will guide you through Klipper installation. After a successful install, and restarting of the app, the Klipper extension should show up in octo4a.
+Please note that klipper ran in octo4a does not support flashing the board's microcontroller. Please handle the actual flashing of Klipper software through a different machine / computer. After the Klipper software is initially flashed on a target board, it will work fine with the app.
