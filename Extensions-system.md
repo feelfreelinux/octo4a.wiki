@@ -28,7 +28,7 @@ Octo4a is bundled with a web terminal extension utilizing [ttyd](https://github.
 Klipper support comes as an experimental extension for octo4a. To install it, please run:
 
 ```
-bash <(curl -s https://raw.githubusercontent.com/feelfreelinux/octo4a/master/scripts/setup-klipper.sh)
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/feelfreelinux/octo4a/master/scripts/setup-klipper.sh)"
 ```
 
 From SSH or the "Web terminal". This will guide you through Klipper installation. After a successful install, and restarting of the app, the Klipper extension should show up in octo4a.
