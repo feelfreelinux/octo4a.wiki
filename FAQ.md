@@ -1,6 +1,6 @@
 ### What are the requirements to run this app?
 
-Octo4a should run on Android 5 (Lolipop) and newer, because it uses Termux under the hood. You will also need an USB OTG cable (preferably the Y type) and about 700 MB of free storage on your phone.
+It is recommended to use an Android device with at least Android 5.0 (lollipop) for best results. Octo4a also comes with experimental support for older Androids up to 4.3. You will also need an USB OTG cable (preferably the Y type) and about 700 MB of free storage on your phone.
 
 ### Why cannot I download octo4a from the Play Store?
 
