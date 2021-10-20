@@ -17,7 +17,7 @@ Can't see the folder? Since Android 11 the access to it has been limited. You ca
 
 ### I'm trying to install a plugin but it does not work. What can I do?
 
-If you haven't already, please install "Plugin dependencies" from octo4a settings and try again. If that does not take care of the problem, please leave a message on the Telegram channel or create an issue describing the plugin you're trying to install.
+If you haven't already, please install "Plugin extras" from octo4a settings and try again. If that does not take care of the problem, please leave a message on the Telegram channel or create an issue describing the plugin you're trying to install.
 
 ### The performance of OctoPrint is poor when the screen is off. What can I do?
 
