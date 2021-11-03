@@ -27,6 +27,10 @@ Please try disabling any battery optimizations in your phone settings. Also make
 
 It is possible that your printer has an uncommon USB vendor id/product id. This happens especially on exotic Chinese 3D printers and mainboards. The app [has a list of VIDs/PIDs](https://github.com/feelfreelinux/octo4a/blob/master/app/app/src/main/res/xml/device_filter.xml) which is used by Android to choose the app to handle the device. You can work this around by manually checking the right driver and selecting it inside octo4a. If you experience it, please leave a message on the Telegram channel or create an issue so that we can add your printer.
 
+### I want to manually access the camera server. How can I do that?
+
+You can access the camera server's stream under `your_ip:5001/mjpeg` and fetch a snapshot of it on `your_ip:5001/snapshot`.
+
 ### I need help with using this app. Is there any way I can get support?
 
 You can join our group on telegram for support [https://t.me/octo4achat](https://t.me/octo4achat) and if you found a bug or a program you can [create an issue](https://github.com/feelfreelinux/octo4a/issues/new).
