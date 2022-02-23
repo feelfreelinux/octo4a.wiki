@@ -31,6 +31,14 @@ It is possible that your printer has an uncommon USB vendor id/product id. This 
 
 You can access the camera server's stream under `your_ip:5001/mjpeg` and fetch a snapshot of it on `your_ip:5001/snapshot`.
 
+### How can I use Web Terminal
+
+After setting up OpenSSH server on settings tab, You can go to `http://<your-ip>:5002` and use root username and the password you selected on the settings tab.
+
+### How can I SSH into
+
+After setting up OpenSSH server on settings tab, You can use `ssh root@<your-ip> -p 8022` command on  a terminal. If you selected another port than 8022, use that.
+
 ### I need help with using this app. Is there any way I can get support?
 
 You can join our group on telegram for support [https://t.me/octo4achat](https://t.me/octo4achat) and if you found a bug or a program you can [create an issue](https://github.com/feelfreelinux/octo4a/issues/new).
